@@ -1,0 +1,6 @@
+{
+  "name": "Pliego",
+  "description": "Editor de PDF para Android con edición de texto e imágenes, OCR sin conexión, tablas, formularios interactivos, herramientas PDF, exportación a Word/Excel/PNG/JPG/TXT y asistente de IA opcional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

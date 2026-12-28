@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Pliego</string>
+    <string name="editor_local">Editor local</string>
+    <string name="loading_doc">Abriendo documento…</string>
+    <string name="cd_brand">Pliego</string>
+    <string name="cd_file_menu">Archivo y proyecto</string>
+    <string name="cd_ai_assistant">Asistente IA</string>
+    <string name="cd_preview">Vista previa</string>
+    <string name="cd_open_pdf">Abrir PDF o proyecto</string>
+    <string name="cd_export_pdf">Exportar PDF</string>
+    <string name="cd_export_options">Otras opciones de guardado</string>
+    <string name="cd_pages">Mostrar páginas</string>
+    <string name="cd_hide_pages">Ocultar páginas</string>
+    <string name="cd_undo">Deshacer</string>
+    <string name="cd_redo">Rehacer</string>
+    <string name="cd_zoom_out">Alejar</string>
+    <string name="cd_zoom_in">Acercar</string>
+    <string name="cd_fit_page">Ajustar página</string>
+    <string name="cd_properties">Mostrar propiedades</string>
+    <string name="cd_hide_properties">Ocultar propiedades</string>
+    <string name="cd_tool_edit">Editar texto</string>
+    <string name="cd_tool_text">Añadir texto</string>
+    <string name="cd_tool_image">Insertar imagen</string>
+    <string name="cd_tool_mark">Resaltar</string>
+    <string name="cd_tool_ocr">Reconocimiento de texto en escaneos</string>
+    <string name="cd_tool_search">Buscar y reemplazar</string>
+    <string name="cd_tool_structure">Estructura, tablas y formularios</string>
+    <string name="cd_tool_toolbox">Herramientas PDF</string>
+    <string name="cd_prev_page">Página anterior</string>
+    <string name="cd_next_page">Página siguiente</string>
+    <string name="cd_help">Ayuda y gestos</string>
+    <string name="cd_close">Cerrar</string>
+</resources>
